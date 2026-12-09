@@ -39,3 +39,7 @@ ECE undergraduate (2027) interested in connecting electronics and software to so
 Embedded systems, electronics engineering, IoT, VLSI, PCB design and software development.
 
 Open to internships and entry-level engineering opportunities.
+
+## Portfolio website
+
+A responsive static portfolio is available in [index.html](index.html). To publish it, enable GitHub Pages from the main branch and root folder in repository settings. The deployment has not yet been verified.
