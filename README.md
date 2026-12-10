@@ -23,7 +23,7 @@ ECE undergraduate (2027) interested in connecting electronics and software to so
 
 | Project | Focus |
 |---|---|
-| Alcohol Detection System for Vehicle Ignition Safety | Diploma final-year hardware project (2024); technical documentation pending |
+| [Alcohol Detection Based Engine Locking System](hardware/alcohol-detection.md) | Diploma team prototype (2024); MQ-3, Arduino, relay, motor and warning indicators |
 | [UCab Premium](https://github.com/manikumar26092005/Cab-Booking-Premium) | MERN team project; team lead as credited in the project README |
 | [TaskFlow](https://github.com/manikumar26092005/Task-flow) | Collaborative Django task management application |
 | [TaskFlow redesign](https://github.com/manikumar26092005/taskflow_django) | Django application with an alternative visual theme |
@@ -33,6 +33,10 @@ ECE undergraduate (2027) interested in connecting electronics and software to so
 - **IoT Systems & Smart Solutions** — SkillDzire and APSCHE, April–June 2026.
 - **Full Stack Developer – MERN Stack** — SmartBridge and APSCHE, 120 hours, completed August 2026.
 - **Quantum Fundamentals** — Amaravati Quantum Valley, Qubitech and WISER, four weeks, one academic credit, February 2026.
+
+## IoT internship learning
+
+[Training details](https://github.com/manikumar26092005/Internship-Certificate/blob/main/iot-learning.md): ESP32, Embedded C fundamentals, GPIO, ADC, PWM, UART, I²C, SPI, wireless protocols and cloud monitoring.
 
 ## Career interests
 
